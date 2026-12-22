@@ -8,8 +8,6 @@
 
 Procedural **Mob-Exclusive 3D Faction Weapons (Cutlass, Crescent Battleaxe, Anchor-Axe, Vex Soul-Dagger, Obsidian Cleaver, 26.x Glaives, Faction Bows & Crossbows) with Dangling Charms & PBR (`Mifjpn-Mob-Weapon-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock & Pocket Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者アセットを使用せず、**`query.is_owner_identifier_any(...)` によってプレイヤー側の武器（`Mifjpn-3D-Tools` 等）と競合せず Mob が装備したときだけ陣営別の本格 3D 鍛造武器に切り替わる 9系統・全15バリエーションの PBR アセット** と、非戦闘時のゆるい持ち歩き揺れ＆柄尻チャームの振り子アニメーションを `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
