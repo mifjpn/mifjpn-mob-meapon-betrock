@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "pillager_siege_crossbow",
+    "metalness_emissive_roughness": "pillager_siege_crossbow_mer",
+    "normal": "pillager_siege_crossbow_normal"
+  }
+}

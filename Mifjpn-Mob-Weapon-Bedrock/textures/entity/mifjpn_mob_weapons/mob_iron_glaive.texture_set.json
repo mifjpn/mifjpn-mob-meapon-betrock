@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "mob_iron_glaive",
+    "metalness_emissive_roughness": "mob_iron_glaive_mer",
+    "normal": "mob_iron_glaive_normal"
+  }
+}

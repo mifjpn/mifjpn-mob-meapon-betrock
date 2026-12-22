@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "vindicator_crescent_axe",
+    "metalness_emissive_roughness": "vindicator_crescent_axe_mer",
+    "normal": "vindicator_crescent_axe_normal"
+  }
+}

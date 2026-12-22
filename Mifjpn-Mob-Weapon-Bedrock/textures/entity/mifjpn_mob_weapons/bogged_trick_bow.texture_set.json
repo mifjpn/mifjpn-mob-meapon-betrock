@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "bogged_trick_bow",
+    "metalness_emissive_roughness": "bogged_trick_bow_mer",
+    "normal": "bogged_trick_bow_normal"
+  }
+}

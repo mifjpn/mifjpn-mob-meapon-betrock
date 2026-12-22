@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "mifjpn:mob_stone_sword",
+      "item": {
+        "minecraft:stone_sword": "query.is_owner_identifier_any('minecraft:wither_skeleton', 'minecraft:skeleton', 'minecraft:zombie')"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_mob_weapons/wither_obsidian_cleaver",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn.mob_broadsword"
+      },
+      "animations": {
+        "wield": "animation.mifjpn.mob_melee.wield"
+      },
+      "scripts": {
+        "animate": [
+          "wield"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.mifjpn_mob_single"
+      ]
+    }
+  }
+}

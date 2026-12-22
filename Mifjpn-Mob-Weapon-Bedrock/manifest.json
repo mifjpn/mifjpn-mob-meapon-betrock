@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Faction Mob 3D Weapons PBR (Bedrock)",
+    "description": "Mob-Exclusive 3D Weapons (Cutlass, Battleaxe, Anchor-Axe, Soul Dagger, Glaives, Faction Bows/Crossbows) & Swinging Charms for Bedrock 26.0+",
+    "uuid": "0d499999-e0d1-527b-956e-9c25bf86d975",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "5d668d11-6e3b-5df8-a711-4c1744be468c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

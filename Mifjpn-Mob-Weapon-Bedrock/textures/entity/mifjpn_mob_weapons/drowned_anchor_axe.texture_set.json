@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "drowned_anchor_axe",
+    "metalness_emissive_roughness": "drowned_anchor_axe_mer",
+    "normal": "drowned_anchor_axe_normal"
+  }
+}

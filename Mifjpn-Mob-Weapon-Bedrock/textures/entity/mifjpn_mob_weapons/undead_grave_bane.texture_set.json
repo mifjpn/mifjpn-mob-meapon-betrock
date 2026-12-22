@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "undead_grave_bane",
+    "metalness_emissive_roughness": "undead_grave_bane_mer",
+    "normal": "undead_grave_bane_normal"
+  }
+}

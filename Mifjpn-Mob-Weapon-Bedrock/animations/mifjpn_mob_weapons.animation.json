@@ -1,0 +1,122 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.mob_melee.wield": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            1.0,
+            -0.6
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.92
+        },
+        "weapon_pose": {
+          "rotation": [
+            "(q.main_hand_item_use_duration > 0.0 || variable.attack_time > 0.0) ? 0.0 : (math.sin(q.life_time * 115.0) * 4.5 + q.modified_move_speed * math.cos(q.life_time * 280.0) * 7.5)",
+            "0.0",
+            "(q.main_hand_item_use_duration > 0.0 || variable.attack_time > 0.0) ? 0.0 : (math.cos(q.life_time * 95.0) * 3.2)"
+          ]
+        },
+        "charm_tassel": {
+          "rotation": [
+            "12.0 + math.sin(q.life_time * 210.0) * 16.0 + q.modified_move_speed * math.sin(q.life_time * 420.0) * 18.0",
+            "0.0",
+            "math.cos(q.life_time * 175.0) * 12.0"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.mob_bow.wield": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            0.6,
+            -0.8
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.94
+        },
+        "weapon_pose": {
+          "rotation": [
+            "(q.main_hand_item_use_duration > 0.0 || variable.attack_time > 0.0) ? 0.0 : (math.sin(q.life_time * 110.0) * 4.0)",
+            "0.0",
+            "(q.main_hand_item_use_duration > 0.0 || variable.attack_time > 0.0) ? 0.0 : (math.cos(q.life_time * 90.0) * 3.5)"
+          ]
+        },
+        "upper_limb": {
+          "rotation": [
+            "-18.0 - ((q.main_hand_item_use_duration > 0.0 || variable.attack_time > 0.0) ? 10.0 : 0.0)",
+            "0.0",
+            "0.0"
+          ]
+        },
+        "lower_limb": {
+          "rotation": [
+            "18.0 + ((q.main_hand_item_use_duration > 0.0 || variable.attack_time > 0.0) ? 10.0 : 0.0)",
+            "0.0",
+            "0.0"
+          ]
+        },
+        "bow_string": {
+          "position": [
+            "0.0",
+            "0.0",
+            "(q.main_hand_item_use_duration > 0.0 || variable.attack_time > 0.0) ? (1.8 + math.sin(q.life_time * 540.0) * 0.15) : 0.0"
+          ]
+        },
+        "charm_tassel": {
+          "rotation": [
+            "18.0 + math.sin(q.life_time * 220.0) * 15.0",
+            "0.0",
+            "math.cos(q.life_time * 180.0) * 12.0"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.mob_crossbow.wield": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            0.8,
+            -0.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.9
+        },
+        "weapon_pose": {
+          "rotation": [
+            "math.sin(q.life_time * 105.0) * 3.2",
+            "0.0",
+            "math.cos(q.life_time * 90.0) * 2.6"
+          ]
+        },
+        "charm_tassel": {
+          "rotation": [
+            "10.0 + math.sin(q.life_time * 200.0) * 14.0",
+            "0.0",
+            "math.cos(q.life_time * 165.0) * 11.0"
+          ]
+        }
+      }
+    }
+  }
+}

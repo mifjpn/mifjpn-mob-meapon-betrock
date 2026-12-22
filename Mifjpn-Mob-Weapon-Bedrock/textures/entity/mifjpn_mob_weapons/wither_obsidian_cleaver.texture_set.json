@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "wither_obsidian_cleaver",
+    "metalness_emissive_roughness": "wither_obsidian_cleaver_mer",
+    "normal": "wither_obsidian_cleaver_normal"
+  }
+}

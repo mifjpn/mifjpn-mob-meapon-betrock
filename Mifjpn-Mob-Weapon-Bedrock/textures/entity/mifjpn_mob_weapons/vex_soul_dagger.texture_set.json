@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "vex_soul_dagger",
+    "metalness_emissive_roughness": "vex_soul_dagger_mer",
+    "normal": "vex_soul_dagger_normal"
+  }
+}

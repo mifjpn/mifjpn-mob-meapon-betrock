@@ -1,0 +1,35 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "mifjpn:mob_iron_sword",
+      "item": {
+        "minecraft:iron_sword": "query.is_owner_identifier_any('minecraft:vex', 'minecraft:zombie', 'minecraft:husk', 'minecraft:drowned', 'minecraft:zombie_villager', 'minecraft:skeleton')"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_mob_weapons/undead_grave_bane",
+        "vex": "textures/entity/mifjpn_mob_weapons/vex_soul_dagger",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn.mob_broadsword",
+        "vex": "geometry.mifjpn.mob_dagger"
+      },
+      "animations": {
+        "wield": "animation.mifjpn.mob_melee.wield"
+      },
+      "scripts": {
+        "animate": [
+          "wield"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.mifjpn_mob_iron_sword"
+      ]
+    }
+  }
+}

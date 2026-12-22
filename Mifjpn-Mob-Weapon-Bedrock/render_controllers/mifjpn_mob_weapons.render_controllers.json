@@ -1,0 +1,65 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.mifjpn_mob_single": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "variable.is_enchanted ? Material.enchanted : Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default",
+        "Texture.enchanted"
+      ]
+    },
+    "controller.render.mifjpn_mob_iron_sword": {
+      "geometry": "query.is_owner_identifier_any('minecraft:vex') ? Geometry.vex : Geometry.default",
+      "materials": [
+        {
+          "*": "variable.is_enchanted ? Material.enchanted : Material.default"
+        }
+      ],
+      "textures": [
+        "query.is_owner_identifier_any('minecraft:vex') ? Texture.vex : Texture.default",
+        "Texture.enchanted"
+      ]
+    },
+    "controller.render.mifjpn_mob_iron_axe": {
+      "geometry": "query.is_owner_identifier_any('minecraft:drowned') ? Geometry.drowned : Geometry.default",
+      "materials": [
+        {
+          "*": "variable.is_enchanted ? Material.enchanted : Material.default"
+        }
+      ],
+      "textures": [
+        "query.is_owner_identifier_any('minecraft:drowned') ? Texture.drowned : Texture.default",
+        "Texture.enchanted"
+      ]
+    },
+    "controller.render.mifjpn_mob_bow": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "variable.is_enchanted ? Material.enchanted : Material.default"
+        }
+      ],
+      "textures": [
+        "query.is_owner_identifier_any('minecraft:stray') ? Texture.stray : (query.is_owner_identifier_any('minecraft:bogged') ? Texture.bogged : (query.is_owner_identifier_any('minecraft:wither_skeleton') ? Texture.wither : Texture.default))",
+        "Texture.enchanted"
+      ]
+    },
+    "controller.render.mifjpn_mob_crossbow": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "variable.is_enchanted ? Material.enchanted : Material.default"
+        }
+      ],
+      "textures": [
+        "query.is_owner_identifier_any('minecraft:piglin', 'minecraft:piglin_brute', 'minecraft:zombified_piglin') ? Texture.piglin : Texture.default",
+        "Texture.enchanted"
+      ]
+    }
+  }
+}

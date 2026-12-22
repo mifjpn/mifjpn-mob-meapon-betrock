@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "piglin_bastion_cutlass",
+    "metalness_emissive_roughness": "piglin_bastion_cutlass_mer",
+    "normal": "piglin_bastion_cutlass_normal"
+  }
+}
